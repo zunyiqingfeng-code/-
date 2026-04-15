@@ -1,0 +1,35 @@
+# 忽略编译生成的文件
+*.exe
+*.obj
+*.pch
+*.ilk
+*.pdb
+*.sln
+*.vcxproj
+*.filters
+*.user
+
+# 忽略编译目录
+Debug/
+Release/
+x64/
+x86/
+build/
+bin/
+obj/
+
+# 忽略系统文件
+Thumbs.db
+.DS_Store
+
+# 忽略日志文件
+*.log
+
+# 忽略IDE配置文件
+.vs/
+.vscode/
+.idea/
+
+# 忽略临时文件
+*.tmp
+*.temp
